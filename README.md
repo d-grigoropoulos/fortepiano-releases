@@ -1,4 +1,5 @@
-# fortepiano-releases
-## Development workspace
+# Fortepiano
 
-For maintainers only: local source checkouts follow the [Canon Ergasterion convention](https://github.com/d-grigoropoulos/canon/blob/main/engineering/README.md#approved-local-development-root--ergasterion-2026-12-11) (`~/Ergasterion` on macOS, `C:\Ergasterion` on Windows). This distribution repository remains separate from application source; installation and downloads are unchanged.
+Compose and arrange music with a piano roll and score editor.
+
+[Download for macOS (Apple silicon)](https://github.com/d-grigoropoulos/fortepiano-releases/releases)
